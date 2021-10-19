@@ -142,7 +142,7 @@ Requirements:
  
      -Develop a Process Navigator--Website to centralize processes into one hub (embedded forms/webpages?) and connect participants with individuals who can help aid participation (idea submitted 10'18'2021)
  
- ~Specifics To Be Developed After Completing Phase II~
+ Specifics To Be Developed After Completing Phase II
 
 ## PHASE IV: Implement vHawai'i Process with Non-Profit/Community Group as a vHawai'i Community Case Study
 
@@ -166,7 +166,8 @@ Ideas:
 
     -Chinatown Community Groups, Neighborhood Board, Chamber of Commerce, etc. (potential community to engage-- over an issue like dealing with Graffiti)
 
-~Specifics To Be Developed After Completing Phase II~
+Specifics To Be Developed After Completing Phase II
 
 PHASE V: Compile Experiences into Website/Report, Formalize Process After Community Case Study
 
+Specifics To Be Developed After Completing Phase II
