@@ -2,15 +2,15 @@
 
 #  TABLE OF CONTENTS
 
-    [Mission Statement](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#1-project-description) 
+[Mission Statement](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#1-project-description) 
 
-    [Guiding Values](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#2-mission-statement)
+[Guiding Values](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#2-mission-statement)
 
-    [People](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#4-people)
+[People](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#4-people)
 
-    [FAQs](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#5-faqs)
+[FAQs](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#5-faqs)
 
-    [Project Planning - DRAFT](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#6-project-planning)
+[Project Planning - DRAFT](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#6-project-planning)
 
 ***
 
