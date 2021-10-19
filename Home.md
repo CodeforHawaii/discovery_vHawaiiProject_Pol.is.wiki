@@ -56,7 +56,7 @@ To reimagine a stronger, more efficient, and more connected democratic problem s
 
 -Rina Nagashima (Co-Founder)
 
--Ben Trevino (Code for Hawai'i Leadership Sponsor)
+-Ben Trevino (Code for Hawai'i Sponsor)
 
 --> Advisory Committee (Coming Soon)
 
