@@ -22,7 +22,7 @@ The vHawaii Project is a grassroots experiment to reimagine the way democratic p
 
 Drawing inspiration from the vTaiwan Project, undertaken by engaged citizens and government officials, implemented by the national government in Taiwan, the vHawaii project is experimenting with the vTaiwan process to improve, simplify, and adjust the framework to fit Hawai’i's unique cultural and political circumstances by Fall 2022. vHawaii is aiming to develop an efficient, nuanced, and transparent policy generation process embedded within state government that policymakers and community members alike can rely on for the state’s biggest decisions, grounded firmly in the principles of consensus-based decision making. The vHawaii project is currently being worked on by individuals from around the state, with generous volunteer support being provided by Code for Hawai'i.
 
-Fig. 1: vTaiwan Process (Beginning Process Template the vHawaii Project will follow)
+## Fig. 1: vTaiwan Process (Beginning Process Template the vHawaii Project will follow)
 
 <img src="https://user-images.githubusercontent.com/91935994/137854832-ad67e90d-ef3d-4c56-859a-bc26206112f6.png" width="600" height="400" />
 
@@ -38,27 +38,27 @@ To reimagine a stronger, more efficient, and more connected democratic problem s
 
 # 3) GUIDING VALUES
 
--Respect
+## -Respect
 
--Effectiveness
+## -Effectiveness
 
--Transparency
+## -Transparency
 
--Responsibility
+## -Responsibility
 
--Innovation
+## -Innovation
 
 ***
 
 # 4) PEOPLE
 
--Cameron Deptula (Co-Founder + Head Investigator)
+## -Cameron Deptula (Co-Founder + Head Investigator)
 
--Rina Nagashima (Co-Founder)
+## -Rina Nagashima (Co-Founder)
 
--Ben Trevino (Code for Hawai'i Sponsor)
+## -Ben Trevino (Code for Hawai'i Sponsor)
 
---> Advisory Committee (Coming Soon)
+## --> Advisory Committee (Coming Soon)
 
 ***
 
