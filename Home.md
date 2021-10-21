@@ -38,15 +38,15 @@ To reimagine a stronger, more efficient, and more connected democratic problem s
 
 # 3) GUIDING VALUES
 
-## -Respect
+## Consensus-Based
 
-## -Effectiveness
+## Efficient
 
-## -Transparency
+## Accessible
 
-## -Responsibility
+## Responsible
 
-## -Innovation
+## Actionable
 
 ***
 
