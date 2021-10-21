@@ -120,11 +120,11 @@ Phase Goals:
 
     2) Solicit feedback from participants
 
-    3) Use experience to identify improvements (if any) that vHawaii can improve the vTaiwan process within each category of the project values (R.E.T.R.I.).
+    3) Use experience to identify improvements (if any) that vHawaii can improve the vTaiwan process within each category of the project values.
 
 Scale:
 
-    Small (~20 people) Pol.is with Code for Hawai'i Membership Base + Friends/Invites
+    Small (20-50 people) Pol.is with Code for Hawai'i Membership Base + Friends/Invites
 
 Requirements:
 
@@ -136,7 +136,7 @@ Requirements:
 
  Phase Goals: 
  
-    1) Improve the vTaiwan Process based on feedback from participants and also better align the program to fit the five project values (R.E.T.R.I.), experiment with changes internally.
+    1) Improve the vTaiwan Process based on feedback from participants and also better align the program to fit the five guiding values, experiment with changes internally.
  
  Ideas:
  
@@ -170,6 +170,6 @@ Ideas:
 
 Specifics To Be Developed After Completing Phase II
 
-PHASE V: Compile Experiences into Website/Report, Formalize Process After Community Case Study
+## PHASE V: Compile Experiences into Website/Report, Formalize Process After Community Case Study
 
-Specifics To Be Developed After Completing Phase II
+     Specifics To Be Developed After Completing Phase II
