@@ -59,13 +59,13 @@ To reimagine a stronger, more efficient, and more connected democratic problem s
 
 # 4) 🧑‍🤝‍🧑 PEOPLE
 
-## -Cameron Deptula (Co-Founder + Head Investigator)
+* ### Cameron Deptula (Co-Founder + Head Investigator)
 
-## -Rina Nagashima (Co-Founder)
+* ### Rina Nagashima (Co-Founder)
 
-## -Ben Trevino (Code for Hawai'i Sponsor)
+* ### Ben Trevino (Code for Hawai'i Sponsor)
 
-## Community Partner Organizations:
+* ### Community Partner Organizations:
 
 Code for Hawaii
 
