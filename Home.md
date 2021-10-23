@@ -1,4 +1,4 @@
-# 👋 Welcome to the vHawaii Project's Wiki Page 📓 !
+# 👋 Welcome to *the vHawaii Project*'s Wiki Page 📓 !
 👀 - If you want to see where we are in the project or are looking for guidance on how to contribute, visit the project's [Readme 🌺 ](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is#readme).
 
 ℹ️ - *This project page will include in-depth background info and an overview of the project's mission, values, people, and plan! As progress is made and work phases are finalized, phases and developed resources will be documented in its own page in this Wiki.*
@@ -7,17 +7,17 @@
 
 # 📌  TOC
 
-[📖 Project Description](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#1-project-description)
+### [📖 Project Description](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#1-project-description)
 
-[🚀 Mission Statement](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#2-mission-statement) 
+### [🚀 Mission Statement](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#2-mission-statement) 
 
-[📜 Guiding Values](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#3-guiding-values)
+### [📜 Guiding Values](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#3-guiding-values)
 
-[🧑‍🤝‍🧑 People](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#4-people)
+### [🧑‍🤝‍🧑 People](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#4-people)
 
-[❓FAQs](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#5-faqs)
+### [❓FAQs](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#5-faqs)
 
-[🌱 Project Planning - DRAFT](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#6-project-planning)
+### [🌱 Project Planning - DRAFT](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#6-project-planning)
 
 ***
 
