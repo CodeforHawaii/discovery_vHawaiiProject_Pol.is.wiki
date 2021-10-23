@@ -1,22 +1,27 @@
+# 👋 Welcome to the vHawaii Project's Wiki Page 📓 !
+👀 - If you want to see where we are in the project or are looking for guidance on how to contribute, visit the project's [Readme 🌺 ](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is#readme).
 
-
-#  TABLE OF CONTENTS
-
-[Project Description](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#1-project-description)
-
-[Mission Statement](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#2-mission-statement) 
-
-[Guiding Values](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#3-guiding-values)
-
-[People](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#4-people)
-
-[FAQs](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#5-faqs)
-
-[Project Planning - DRAFT](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#6-project-planning)
+ℹ️ - *This project page will include in-depth background info and an overview of the project's mission, values, people, and plan! As progress is made and work phases are finalized, phases and developed resources will be documented in its own page in this Wiki.*
 
 ***
 
-# 1) PROJECT DESCRIPTION
+# 📌  TOC
+
+[📖 Project Description](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#1-project-description)
+
+[🚀 Mission Statement](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#2-mission-statement) 
+
+[📜 Guiding Values](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#3-guiding-values)
+
+[🧑‍🤝‍🧑 People](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#4-people)
+
+[❓FAQs](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#5-faqs)
+
+[🌱 Project Planning - DRAFT](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#6-project-planning)
+
+***
+
+# 1) 📖 PROJECT DESCRIPTION
 
 **The vHawaii Project is a grassroots experiment to reimagine the way democratic political engagement and policy generation is approached in Hawai’i through the embrace of technology and online engagement.** 
 
@@ -32,13 +37,13 @@ Drawing inspiration from the vTaiwan Project, undertaken by engaged citizens and
 ***
 
 
-# 2) MISSION STATEMENT
+# 2) 🚀 MISSION STATEMENT
 
 To reimagine a stronger, more efficient, and more connected democratic problem solving process for Hawai’i through the embrace of technology, out-of-the-box thinking, and a consensus-based approach to policy-making.
 
 ***
 
-# 3) GUIDING VALUES
+# 3) 📜 GUIDING VALUES
 
 ## Consensus-Based
 
@@ -52,7 +57,7 @@ To reimagine a stronger, more efficient, and more connected democratic problem s
 
 ***
 
-# 4) PEOPLE
+# 4) 🧑‍🤝‍🧑 PEOPLE
 
 ## -Cameron Deptula (Co-Founder + Head Investigator)
 
@@ -68,7 +73,7 @@ Code for Hawaii
 
 ***
 
-# 5) FAQs
+# 5) ❓ FAQs
 
 **Q: How did the vHawaii Project begin?** The vHawaii Project began out of the experience that two college students (Cameron and Rina) had with the 2021 State of Hawai’i Legislative Session, and contract work for the State of Hawai’i’s Department of Business, Economic Development, and Tourism. Both experiences made clear two things: state leaders are often hesitant to act boldly, despite high demand for action, and the general public was not being engaged through testimony writing and public consultations. Instead, traditional public engagement processes were dominated by lobbyists and special interest groups. It was clear that there was both a need for our leaders to receive better feedback from members of the public, and a need to find easier ways for average Hawai’i residents to have their voices heard on critical issues. Out of this need, the students convened a diverse group of local government professionals, business leaders, technologists, students, and members of the general public to explore an alternate path for decision-making, policy development, and public problem solving in the state--reimagining the way democracy might be conducted in Hawai’i.
 
@@ -80,7 +85,7 @@ Code for Hawaii
 
 ***
 
-# 6) PROJECT PLAN (PROVISIONAL)
+# 6) 🌱 PROJECT PLAN (PROVISIONAL)
 
 ## PHASE I: Develop vTaiwan Tools for vHawaii Use
 
