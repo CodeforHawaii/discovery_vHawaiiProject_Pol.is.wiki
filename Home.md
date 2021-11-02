@@ -85,7 +85,7 @@ To reimagine a stronger, more efficient, and more connected democratic problem s
 
 ***
 
-# 6) 🌱 PROJECT PLAN (PROVISIONAL)
+# 6) 🌱 PROJECT PLAN - DRAFT
 
 ## PHASE I: Develop vTaiwan Tools for vHawaii Use
 
