@@ -1,5 +1,5 @@
 # 👋 Welcome to *the vHawaii Project*'s Wiki Page 📓 !
-👀 - If you want to see where we are in the project or are looking for guidance on how to contribute, visit the project's [Readme 🌺 ](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is#readme).
+👀 - If you want to see where we are in the project or are looking for guidance on how to contribute, visit the project's [Readme 🌺 ](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is#readme). If you're looking for external resources such as similar projects around the world or information about Pol.is, visit the project's [Information Resources](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is/wiki/Information-Resources) page.
 
 ℹ️ - *This project page will include in-depth background info and an overview of the project's mission, values, people, and plan! As progress is made and work phases are finalized, phases and developed resources will be documented in its own page in this Wiki.*
 
@@ -23,11 +23,11 @@
 
 # 1) 📖 PROJECT DESCRIPTION
 
-**The vHawaii Project is a grassroots experiment to reimagine the way democratic political engagement and policy generation is approached in Hawai’i through the embrace of technology and online engagement.** 
+**The vHawaii Project is a grassroots experiment to reimagine the way democratic political engagement and policy generation is approached in Hawaii through the embrace of technology and online engagement.** 
 
-Our state is at a crossroads, requiring our leaders to make critical decisions on behalf of Hawai'i's public. However, traditional attempts at engaging with the community in meaningful dialogues to inform these decisions have been failing us. From TMT to affordable housing development, there has been a disconnect between the decision making process relied on by local elected officials and the wishes of various community groups. This makes traditional decision making tools both unreliable for state leaders, and unrepresentative for local communities, paralyzing decision making and limiting progress in our state.
+Our state is at a crossroads, requiring our leaders to make critical decisions on behalf of Hawaii's public. However, traditional attempts at engaging with the community in meaningful dialogues to inform these decisions have been failing us. From TMT to affordable housing development, there has been a disconnect between the decision making process relied on by local elected officials and the wishes of various community groups. This makes traditional decision making tools both unreliable for state leaders, and unrepresentative for local communities, paralyzing decision making and limiting progress in our state.
 
-Drawing inspiration from the vTaiwan Project, undertaken by engaged citizens and government officials, implemented by the national government in Taiwan, the vHawaii project is experimenting with the vTaiwan process to improve, simplify, and adjust the framework to fit Hawai’i's unique cultural and political circumstances by Fall 2022. vHawaii is aiming to develop an efficient, nuanced, and transparent policy generation process embedded within state government that policymakers and community members alike can rely on for the state’s biggest decisions, grounded firmly in the principles of consensus-based decision making. The vHawaii project is currently being worked on by individuals from around the state, with generous technical support and resource development being provided by Code for Hawai'i volunteers.
+Drawing inspiration from the vTaiwan Project, undertaken by engaged citizens and government officials, implemented by the national government in Taiwan, the vHawaii project is experimenting with the vTaiwan process to improve, simplify, and adjust the framework to fit Hawaii's unique cultural and political circumstances by Fall 2022. vHawaii is aiming to develop an efficient, nuanced, and transparent policy generation process embedded within state government that policymakers and community members alike can rely on for the state’s biggest decisions, grounded firmly in the principles of consensus-based decision making. The vHawaii project is currently being worked on by individuals from around the state, with generous technical support and resource development being provided by Code for Hawaii volunteers.
 
 ## Fig. 1: vTaiwan Process (Template the vHawaii Project will follow and modify)
 
@@ -39,7 +39,7 @@ Drawing inspiration from the vTaiwan Project, undertaken by engaged citizens and
 
 # 2) 🚀 MISSION STATEMENT
 
-To reimagine a stronger, more efficient, and more connected democratic problem solving process for Hawai’i through the embrace of technology, out-of-the-box thinking, and a consensus-based approach to policy-making.
+To reimagine a stronger, more efficient, and more connected democratic problem solving process for Hawaii through the embrace of technology, out-of-the-box thinking, and a consensus-based approach to policy-making.
 
 ***
 
@@ -63,7 +63,7 @@ To reimagine a stronger, more efficient, and more connected democratic problem s
 
 * ### Rina Nagashima (Co-Founder)
 
-* ### [Ben Trevino](https://www.codeforamerica.org/people/ben-trevino/) (Code for Hawai'i Sponsor)
+* ### [Ben Trevino](https://www.codeforamerica.org/people/ben-trevino/) (Code for Hawaii Sponsor)
 
 * ### Partner Organizations:
 
@@ -75,7 +75,7 @@ To reimagine a stronger, more efficient, and more connected democratic problem s
 
 # 5) ❓ FAQs
 
-**Q: How did the vHawaii Project begin?** The vHawaii Project began out of the experience that two college students (Cameron and Rina) had with the 2021 State of Hawai’i Legislative Session, and contract work for the State of Hawai’i’s Department of Business, Economic Development, and Tourism. Both experiences made clear two things: state leaders are often hesitant to act boldly, despite high demand for action, and the general public was not being engaged through testimony writing and public consultations. Instead, traditional public engagement processes were dominated by lobbyists and special interest groups. It was clear that there was both a need for our leaders to receive better feedback from members of the public, and a need to find easier ways for average Hawai’i residents to have their voices heard on critical issues. Out of this need, the students convened a diverse group of local government professionals, business leaders, technologists, students, and members of the general public to explore an alternate path for decision-making, policy development, and public problem solving in the state--reimagining the way democracy might be conducted in Hawai’i.
+**Q: How did the vHawaii Project begin?** The vHawaii Project began out of the experience that two college students (Cameron and Rina) had with the 2021 State of Hawaii Legislative Session, and contract work for the State of Hawaii’s Department of Business, Economic Development, and Tourism. Both experiences made clear two things: state leaders are often hesitant to act boldly, despite high demand for action, and the general public was not being engaged through testimony writing and public consultations. Instead, traditional public engagement processes were dominated by lobbyists and special interest groups. It was clear that there was both a need for our leaders to receive better feedback from members of the public, and a need to find easier ways for average Hawaii residents to have their voices heard on critical issues. Out of this need, the students convened a diverse group of local government professionals, business leaders, technologists, students, and members of the general public to explore an alternate path for decision-making, policy development, and public problem solving in the state--reimagining the way democracy might be conducted in Hawaii.
 
 **Q: How is community engagement conducted currently in the State?** Community engagement throughout Hawaii typically relies on interactions between state leaders and the public through a mix of official, legally-mandated public input sessions via public hearings, informal interactions with the public through meeting requests or correspondence, and political opinion polling. Unfortunately, the first two methods of interactions too often result in either limited public engagement or leave leaders with little infrastructure to organize individual input into actionable feedback. Further, it's often the case that those who participate in these efforts are lobbyists, not the general public. Political opinion polling on the other hand allows leaders to view the opinion of individuals and groups around the state, however this process relies heavily on the quality of polling methodologies and leaves little room for consensus-based decision making or creative problem solving with the public. The vHawaii Project believes that a better way forward is possible, which can both provide the public more accessibility, ease-of-participation, and opportunities to improve government policies, and which can provide government officials broad participation, easy-to-manage processes, and clear recommendations to inform their decisions.
 
@@ -91,7 +91,7 @@ To reimagine a stronger, more efficient, and more connected democratic problem s
 
 Phase Goals:
 
-1) Develop Full Digital Infrastructure Required for vTaiwan Process (Code for Hawai'i devs will help)
+1) Develop Full Digital Infrastructure Required for vTaiwan Process (Code for Hawaii devs will help)
 
 2) Develop Collective Knowledge (via GitHub) and Share with Group on How to Set Up/Manage Programs
 
@@ -133,7 +133,7 @@ Phase Goals:
 
 Scale:
 
-    Small (20-50 people) Pol.is with Code for Hawai'i Membership Base + Friends/Invites
+    Small (20-50 people) Pol.is with Code for Hawaii Membership Base + Friends/Invites
 
 Requirements:
 
