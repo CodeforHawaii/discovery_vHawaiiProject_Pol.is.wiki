@@ -7,15 +7,15 @@
 
 # 📌  TOC
 
-### [📖 Project Description](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#1-project-description)
+### [📖 Project Description](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is/wiki#1--project-description)
 
-### [🚀 Mission Statement](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#2-mission-statement) 
+### [🚀 Mission Statement](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is/wiki#2--mission-statement) 
 
-### [📜 Guiding Values](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#3-guiding-values)
+### [📜 Guiding Values](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is/wiki#3--guiding-values)
 
-### [🧑‍🤝‍🧑 People](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#4-people)
+### [🧑‍🤝‍🧑 People](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is/wiki#4--people)
 
-### [❓FAQs](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#5-faqs)
+### [❓FAQs](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is/wiki#5--faqs)
 
 ### [🌱 Project Planning - DRAFT](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is/wiki#6--project-plan---draft)
 
