@@ -17,7 +17,7 @@
 
 ### [❓FAQs](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#5-faqs)
 
-### [🌱 Project Planning - DRAFT](https://github.com/CodeforHawaii/discovery_HIPolicyProcess_Pol.is/wiki#6-project-planning)
+### [🌱 Project Planning - DRAFT](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is/wiki#6--project-plan---draft)
 
 ***
 
