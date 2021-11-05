@@ -1,5 +1,5 @@
 # 👋 Welcome to *the vHawaii Project*'s Wiki Page 📓 !
-👀 - If you want to see where we are in the project or are looking for guidance on how to contribute, visit the project's [Readme 🌺 ](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is#readme). If you're looking for external resources such as similar projects around the world or information about Pol.is, visit the project's [Information Resources](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is/wiki/%F0%9F%97%84%EF%B8%8F-Information-Resources) page.
+👀 - If you want to see where we are in the project or are looking for guidance on how to contribute, visit the project's [Readme 🌺 ](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is#readme). If you're looking for external resources such as similar projects around the world or information about Pol.is, visit the project's [Information Resources](https://github.com/CodeforHawaii/discovery_vHawaiiProject_Pol.is/wiki/Information-Resources) page.
 
 ℹ️ - *This project page will include in-depth background info and an overview of the project's mission, values, people, and plan! As progress is made and work phases are finalized, phases and developed resources will be documented in its own page in this Wiki.*
 
